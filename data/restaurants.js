@@ -104,6 +104,13 @@ window.DASHBOARD_DATA = {
       "freshness": "Linked where available",
       "url": "#",
       "contributes": "Primary confirmation path for menus, booking links, hours, and live availability."
+    },
+    {
+      "id": "seriouseats-jibaritos",
+      "title": "Serious Eats: The Best Jibaritos in Chicago",
+      "freshness": "Guide checked Dec. 2026; open status re-verified via Maps Dec. 2026",
+      "url": "https://www.seriouseats.com/best-jibaritos-in-chicago",
+      "contributes": "Where to eat Chicago's own plantain sandwich — the jibarito, invented at Borinquen Restaurant in Humboldt Park in 1996 — plus the specialists keeping it alive."
     }
   ],
   "laneDefs": [
@@ -3077,6 +3084,359 @@ window.DASHBOARD_DATA = {
         "iconic",
         "personal"
       ]
+    },
+    {
+      "id": "jibaritos-y-mas",
+      "name": "Jibaritos y Más",
+      "neighborhood": "Logan Square",
+      "address": "3400 W Fullerton Ave",
+      "cuisine": [
+        "Puerto Rican",
+        "Sandwiches",
+        "Fast Casual"
+      ],
+      "occasions": [
+        "Lunch",
+        "Casual",
+        "Takeout"
+      ],
+      "lanes": [
+        "essential",
+        "iconic",
+        "personal"
+      ],
+      "price": 1,
+      "novelty": 22,
+      "heat": 88,
+      "opened": "2011-01-01",
+      "format": "Counter-serve jibarito specialist",
+      "menu": [
+        "Steak jibarito with garlic mayo on crispy fried plantains",
+        "Pernil (roast pork) jibarito",
+        "Tostones, maduros, and rice with gandules"
+      ],
+      "note": "The city's go-to jibarito counter: the bread is twice-fried green plantain, the garlic hits first, and the line of regulars says the rest. The jibarito is Chicago's own invention — born in Humboldt Park in 1996.",
+      "sourceIds": [
+        "seriouseats-jibaritos",
+        "official-sites"
+      ],
+      "url": "https://www.jibaritosymas.net/",
+      "lat": 41.925,
+      "lng": -87.712,
+      "tone": "#2f7d4f"
+    },
+    {
+      "id": "papas-cache-sabroso",
+      "name": "Papa's Cache Sabroso",
+      "neighborhood": "Humboldt Park",
+      "address": "2517 W Division St",
+      "cuisine": [
+        "Puerto Rican",
+        "Rotisserie",
+        "Sandwiches"
+      ],
+      "occasions": [
+        "Lunch",
+        "Casual",
+        "Group"
+      ],
+      "lanes": [
+        "essential",
+        "classic",
+        "personal"
+      ],
+      "price": 1,
+      "novelty": 18,
+      "heat": 84,
+      "opened": "2003-01-01",
+      "format": "Beach-shack BYOB on Paseo Boricua",
+      "menu": [
+        "Pollo chon: rotisserie chicken over garlicky jibarito fixings",
+        "Steak jibarito",
+        "Arroz con gandules and sweet plantains"
+      ],
+      "note": "A tiny, beach-themed BYOB on Division Street's Paseo Boricua with rotisserie chicken worthy of the jibarito it tops. Closed Sundays.",
+      "sourceIds": [
+        "seriouseats-jibaritos",
+        "official-sites"
+      ],
+      "url": "http://papascache.com/",
+      "lat": 41.903,
+      "lng": -87.69,
+      "tone": "#b0582f"
+    },
+    {
+      "id": "jibarito-stop",
+      "name": "The Jibarito Stop",
+      "neighborhood": "Loop",
+      "address": "174 N Wabash Ave",
+      "cuisine": [
+        "Puerto Rican",
+        "Sandwiches",
+        "Fast Casual"
+      ],
+      "occasions": [
+        "Lunch",
+        "Casual",
+        "Takeout"
+      ],
+      "lanes": [
+        "essential",
+        "personal"
+      ],
+      "price": 1,
+      "novelty": 35,
+      "heat": 82,
+      "opened": "2015-01-01",
+      "format": "Pilsen-born jibarito counter, now in the Loop",
+      "menu": [
+        "Classic steak jibarito",
+        "Chicken and vegetarian jibaritos",
+        "Empanadas and tostones"
+      ],
+      "note": "Started in Pilsen, now slinging plantain sandwiches steps from the Wabash L — the easiest jibarito to grab downtown on a workday.",
+      "sourceIds": [
+        "seriouseats-jibaritos",
+        "official-sites"
+      ],
+      "url": "http://www.thejibaritostop.com/",
+      "lat": 41.885,
+      "lng": -87.626,
+      "tone": "#8a6a2f"
+    },
+    {
+      "id": "jims-original",
+      "name": "Jim's Original",
+      "neighborhood": "Near West Side",
+      "address": "1250 S Union Ave",
+      "cuisine": [
+        "Hot Dogs",
+        "Sandwiches",
+        "Chicago"
+      ],
+      "occasions": [
+        "Lunch",
+        "Casual",
+        "Takeout"
+      ],
+      "lanes": [
+        "iconic",
+        "classic"
+      ],
+      "price": 1,
+      "novelty": 10,
+      "heat": 80,
+      "opened": "1939-01-01",
+      "format": "Maxwell Street Polish stand, open nearly all night",
+      "menu": [
+        "Maxwell Street Polish with grilled onions and sport peppers",
+        "Pork chop sandwich",
+        "Fresh-cut fries"
+      ],
+      "note": "The home of the Maxwell Street Polish since 1939 — a sidewalk window, a mountain of grilled onions, and hours that run to 1 a.m. daily.",
+      "sourceIds": [
+        "eater-iconic-crawl-2026-06",
+        "official-sites"
+      ],
+      "url": "http://www.jimsoriginal.com/",
+      "lat": 41.866,
+      "lng": -87.645,
+      "tone": "#a33d2f"
+    },
+    {
+      "id": "wieners-circle",
+      "name": "The Wiener's Circle",
+      "neighborhood": "Lincoln Park",
+      "address": "2622 N Clark St",
+      "cuisine": [
+        "Hot Dogs",
+        "Burgers",
+        "Chicago"
+      ],
+      "occasions": [
+        "Casual",
+        "Takeout",
+        "Group"
+      ],
+      "lanes": [
+        "iconic",
+        "personal"
+      ],
+      "price": 1,
+      "novelty": 14,
+      "heat": 83,
+      "opened": "1983-01-01",
+      "format": "Char-dog stand famous for late-night heckling",
+      "menu": [
+        "Char dog dragged through the garden",
+        "Char cheddar burger",
+        "Cheese fries"
+      ],
+      "note": "Char dogs by day, roast-the-customer theater after midnight — a Lincoln Park rite of passage. Order the char dog with everything and take the abuse.",
+      "sourceIds": [
+        "eater-iconic-crawl-2026-06",
+        "official-sites"
+      ],
+      "url": "https://www.wienerscirclechicago.com/",
+      "lat": 41.93,
+      "lng": -87.643,
+      "tone": "#c24b4b"
+    },
+    {
+      "id": "ricobenes",
+      "name": "Ricobene's",
+      "neighborhood": "Bridgeport",
+      "address": "252 W 26th St",
+      "cuisine": [
+        "Italian American",
+        "Sandwiches",
+        "Pizza"
+      ],
+      "occasions": [
+        "Lunch",
+        "Casual",
+        "Takeout"
+      ],
+      "lanes": [
+        "classic",
+        "personal"
+      ],
+      "price": 1,
+      "novelty": 12,
+      "heat": 81,
+      "opened": "1946-01-01",
+      "format": "Late-night counter famous for the breaded steak sandwich",
+      "menu": [
+        "Breaded steak sandwich with red sauce and mozzarella",
+        "Pizza puffs and thin-crust pies",
+        "Fresh-cut fries"
+      ],
+      "note": "The breaded steak sandwich — a brick of fried steak, marinara, and cheese on French bread — has anchored this South Side counter since 1946. Open past midnight most nights.",
+      "sourceIds": [
+        "choose-chicago-classics",
+        "official-sites"
+      ],
+      "url": "https://ricobenespizza.com/",
+      "lat": 41.846,
+      "lng": -87.634,
+      "tone": "#7d4a2f"
+    },
+    {
+      "id": "lems-bar-b-q",
+      "name": "Lem's Bar-B-Q",
+      "neighborhood": "Chatham",
+      "address": "311 E 75th St",
+      "cuisine": [
+        "Barbecue",
+        "Chicago",
+        "South Side"
+      ],
+      "occasions": [
+        "Casual",
+        "Takeout",
+        "Group"
+      ],
+      "lanes": [
+        "iconic",
+        "classic"
+      ],
+      "price": 1,
+      "novelty": 16,
+      "heat": 86,
+      "opened": "1954-01-01",
+      "format": "Aquarium-smoker rib tips and hot links, takeout only",
+      "menu": [
+        "Rib tips with tangy-hot sauce",
+        "Hot links",
+        "Half-and-half combo over fries and white bread"
+      ],
+      "note": "The standard-bearer of South Side aquarium-smoker barbecue: rib tips and hot links out a takeout window since the 1950s. Closed Tuesdays.",
+      "sourceIds": [
+        "eater-iconic-crawl-2026-06",
+        "official-sites"
+      ],
+      "url": "http://lemsque.com/",
+      "lat": 41.758,
+      "lng": -87.617,
+      "tone": "#5e3a28"
+    },
+    {
+      "id": "superdawg",
+      "name": "Superdawg Drive-In",
+      "neighborhood": "Norwood Park",
+      "address": "6363 N Milwaukee Ave",
+      "cuisine": [
+        "Hot Dogs",
+        "Fast Casual",
+        "Chicago"
+      ],
+      "occasions": [
+        "Casual",
+        "Takeout",
+        "Group"
+      ],
+      "lanes": [
+        "iconic",
+        "classic"
+      ],
+      "price": 1,
+      "novelty": 11,
+      "heat": 78,
+      "opened": "1948-01-01",
+      "format": "Carhop drive-in under the rooftop hot-dog statues",
+      "menu": [
+        "Superdawg in a box with crinkle fries",
+        "Whoopskidawg (Polish)",
+        "Hand-dipped milkshakes"
+      ],
+      "note": "A 1948 drive-in where carhops still bring the tray to your window and the flirting rooftop hot dogs, Maurie and Flaurie, are city landmarks.",
+      "sourceIds": [
+        "choose-chicago-classics",
+        "official-sites"
+      ],
+      "url": "http://www.superdawg.com/",
+      "lat": 41.997,
+      "lng": -87.787,
+      "tone": "#2f6b8a"
+    },
+    {
+      "id": "harolds-chicken-wabash",
+      "name": "Harold's Chicken Shack",
+      "neighborhood": "South Loop",
+      "address": "612 S Wabash Ave",
+      "cuisine": [
+        "Fried Chicken",
+        "Chicago",
+        "South Side"
+      ],
+      "occasions": [
+        "Lunch",
+        "Casual",
+        "Takeout"
+      ],
+      "lanes": [
+        "iconic",
+        "personal"
+      ],
+      "price": 1,
+      "novelty": 13,
+      "heat": 79,
+      "opened": "1950-01-01",
+      "format": "Fried chicken with mild sauce, a South Side institution downtown",
+      "menu": [
+        "Half dark fried-to-order with mild sauce",
+        "Wings over fries and white bread",
+        "Fried catfish"
+      ],
+      "note": "Harold Pierce's chicken shacks have fed the South Side since 1950; this Wabash location puts the mild-sauce ritual within walking distance of the Loop.",
+      "sourceIds": [
+        "eater-iconic-crawl-2026-06",
+        "official-sites"
+      ],
+      "url": "https://www.haroldschickendowntown.com/",
+      "lat": 41.874,
+      "lng": -87.626,
+      "tone": "#b08a2f"
     }
   ],
   "reservationLinks": {
